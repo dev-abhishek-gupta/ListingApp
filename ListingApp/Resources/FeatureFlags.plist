@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>isCarouselEnabled</key>
+    <true/>
+    <key>isGridEnabled</key>
+    <true/>
+    <key>isNetworkLoggingEnabled</key>
+    <true/>
+    <key>persistenceBackend</key>
+    <string>swiftData</string>
+</dict>
+</plist>
